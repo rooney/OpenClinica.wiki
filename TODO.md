@@ -97,6 +97,7 @@ Tasks>CRFs>Batch CRF version migration
 - Subject Matrix > View a subject > click Global Subject Record link, then Edit Record - Flag should be replaced with empty query bubble:
 ![image](https://user-images.githubusercontent.com/8669485/29750452-ce2091b2-8b0d-11e7-86a1-e7ffa37b5ea0.png)
 When I cancel out of the Edit screen, it returns me to Administer Subjects. Should return to View Subject Record screen (where I was prior to clicking Global Subject Record/Edit)
+   #### fixed in commit 756a6d1c0822479a65091ee96ff606985fc936a6
 - This has been an issue for a long time, but thought I'd mention it...Subject Matrix > View a subject > CRFs are listed in order 1,2,3,4. Enter data into CRF 1. It returns you to the View subject record, but now the CRFs are listed in order 2,3,4,1. This has been a point of confusion for site users in 3.x for some time- if we can take it out, let's!
 - Tasks >Schedule Event - Flags should be empty query bubbles. Also, for start date/time, the asterisk should be next to the start date field (time is not required, but start date is.)
 ![image](https://user-images.githubusercontent.com/8669485/29741639-1ee6c316-8a3f-11e7-8769-3dcd05cc9ad6.png)
