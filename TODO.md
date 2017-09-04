@@ -119,7 +119,7 @@ Icons are incorrect (e.g., "new" with an empty bubble (meaning not yet created)
 (though I went in later, and they were consistent - I guess they're inconsistently inconsistent)
 ![image](https://user-images.githubusercontent.com/8669485/29741858-dd90f20c-8a42-11e7-86c4-7f146a1f5c93.png)
 
-fixed in commit 9fe406c3558aa1faa1a5771e730b1d6e15d5ca90
+### fixed in commit 74e2c43c765adbed447bac3bb34a6780f5e1f69b
 
 - Tasks>Create Dataset>start to build a dataset...select some items>in left selection bar, select View Selected Items.
 Group attributes should be removed
