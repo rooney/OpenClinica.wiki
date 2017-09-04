@@ -146,4 +146,4 @@ a3c-11e7-9b77-38d5584d41e9.png)
 Remove Double Data Entry and Password Required
 Not sure if SDV status should stay or go (since this can't be set at the study level)
 ![image](https://user-images.githubusercontent.com/8669485/29753832-b9d9d454-8b47-11e7-992e-e9ff59a7611a.png)
-## fixed in commit f32ba695edfb559f634fcbefdd4b97870aeaffe7
+#### fixed in commit f32ba695edfb559f634fcbefdd4b97870aeaffe7
