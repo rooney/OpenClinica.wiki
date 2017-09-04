@@ -127,6 +127,8 @@ Interviewer fields should be removed
 Event Location should be removed
 ![image](https://user-images.githubusercontent.com/8669485/29741475-9516b7e8-8a3b-11e7-8962-bf801dc02048.png)
 
+### fixed in commit e367209344a1d44f8a29b528cf1fc5b72a324a78
+
 - Tasks>Create Dataset...get to the end - alignment of selections and radio buttons is messy:
 ![image](https://user-images.githubusercontent.com/8669485/29742254-8a91e92e-8a49-11e7-90a8-0f71006e9087.png)
 
