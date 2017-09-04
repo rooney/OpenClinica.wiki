@@ -111,6 +111,7 @@ Icons are incorrect (e.g., "new" with an empty bubble (meaning not yet created)
 ![image](https://user-images.githubusercontent.com/8669485/29742306-cbb4e978-8a4a-11e7-9e52-1a205f6759fb.png)
 -Closed Modified has wrong font in queries detailed table.
 ![image](https://user-images.githubusercontent.com/8669485/29742448-7636a114-8a4d-11e7-9db7-dde175b238b4.png)
+#### fixed in commit 3f14ea8eab86f94749f6eafc2c4a025df40f8e80
 
 ### - Create Dataset:
 
