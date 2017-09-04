@@ -99,10 +99,8 @@ Tasks>CRFs>Batch CRF version migration
 When I cancel out of the Edit screen, it returns me to Administer Subjects. Should return to View Subject Record screen (where I was prior to clicking Global Subject Record/Edit)
 - This has been an issue for a long time, but thought I'd mention it...Subject Matrix > View a subject > CRFs are listed in order 1,2,3,4. Enter data into CRF 1. It returns you to the View subject record, but now the CRFs are listed in order 2,3,4,1. This has been a point of confusion for site users in 3.x for some time- if we can take it out, let's!
 - Tasks >Schedule Event - Flags should be empty query bubbles. Also, for start date/time, the asterisk should be next to the start date field (time is not required, but start date is.)
-  #### fixed in commit ff53949ed5fabcb89b9eb3782e4068c4722581db
-
 ![image](https://user-images.githubusercontent.com/8669485/29741639-1ee6c316-8a3f-11e7-8769-3dcd05cc9ad6.png)
-   #### fixed in 
+   #### fixed in commit ff53949ed5fabcb89b9eb3782e4068c4722581db 
 ### - Queries and Queries Window:
 - Event-level Query window now lists the user(s) in assign to drop-down, but shows "first last" instead of user's first name and last name:
 ![image](https://user-images.githubusercontent.com/8669485/29750333-e11e9c3e-8b0b-11e7-83b9-5471a677ff61.png)
@@ -113,7 +111,7 @@ Icons are incorrect (e.g., "new" with an empty bubble (meaning not yet created)
 ![image](https://user-images.githubusercontent.com/8669485/29742306-cbb4e978-8a4a-11e7-9e52-1a205f6759fb.png)
 -Closed Modified has wrong font in queries detailed table.
 ![image](https://user-images.githubusercontent.com/8669485/29742448-7636a114-8a4d-11e7-9db7-dde175b238b4.png)
-#### fixed in commit 3f14ea8eab86f94749f6eafc2c4a025df40f8e80
+  #### fixed in commit 3f14ea8eab86f94749f6eafc2c4a025df40f8e80
 
 ### - Create Dataset:
 
@@ -121,18 +119,18 @@ Icons are incorrect (e.g., "new" with an empty bubble (meaning not yet created)
 ![image](https://user-images.githubusercontent.com/8669485/29741434-f09ba39a-8a3a-11e7-936a-fad228a67ec1.png)
 (though I went in later, and they were consistent - I guess they're inconsistently inconsistent)
 ![image](https://user-images.githubusercontent.com/8669485/29741858-dd90f20c-8a42-11e7-86c4-7f146a1f5c93.png)
-#### fixed in commit 3d9f869115778aa55713c52d86d212fee84e489a
+   #### fixed in commit 3d9f869115778aa55713c52d86d212fee84e489a
 
 - Tasks>Create Dataset>start to build a dataset...select some items>in left selection bar, select View Selected Items.
 Group attributes should be removed
 Interviewer fields should be removed
 Event Location should be removed
 ![image](https://user-images.githubusercontent.com/8669485/29741475-9516b7e8-8a3b-11e7-8962-bf801dc02048.png)
-#### fixed in commit e367209344a1d44f8a29b528cf1fc5b72a324a78
+   #### fixed in commit e367209344a1d44f8a29b528cf1fc5b72a324a78
 
 - Tasks>Create Dataset...get to the end - alignment of selections and radio buttons is messy:
 ![image](https://user-images.githubusercontent.com/8669485/29742254-8a91e92e-8a49-11e7-90a8-0f71006e9087.png)
-#### fixed in commit 5bcdd763d54db22847995caebfddce7e46e88975
+   #### fixed in commit 5bcdd763d54db22847995caebfddce7e46e88975
 
 - Tasks>Create Dataset...workflow should be removed (from all screens)
 Also...there are scroll bars on many screens that are not needed  and should be removed.
@@ -142,7 +140,7 @@ a3c-11e7-9b77-38d5584d41e9.png)
 
 -Tasks>Create Dataset - create a dataset, click Go back to dataset - old delete icon should be replaced with new one:
 ![image](https://user-images.githubusercontent.com/8669485/29741905-accbdee2-8a43-11e7-950d-b980876d3ed9.png)
-#### fixed in commit 3f14ea8eab86f94749f6eafc2c4a025df40f8e80
+  #### fixed in commit 3f14ea8eab86f94749f6eafc2c4a025df40f8e80
 
 ## Tasks>Sites
 
@@ -150,4 +148,4 @@ a3c-11e7-9b77-38d5584d41e9.png)
 Remove Double Data Entry and Password Required
 Not sure if SDV status should stay or go (since this can't be set at the study level)
 ![image](https://user-images.githubusercontent.com/8669485/29753832-b9d9d454-8b47-11e7-992e-e9ff59a7611a.png)
-#### fixed in commit f32ba695edfb559f634fcbefdd4b97870aeaffe7
+   #### fixed in commit f32ba695edfb559f634fcbefdd4b97870aeaffe7
