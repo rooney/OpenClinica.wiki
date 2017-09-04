@@ -118,7 +118,6 @@ Icons are incorrect (e.g., "new" with an empty bubble (meaning not yet created)
 ![image](https://user-images.githubusercontent.com/8669485/29741434-f09ba39a-8a3a-11e7-936a-fad228a67ec1.png)
 (though I went in later, and they were consistent - I guess they're inconsistently inconsistent)
 ![image](https://user-images.githubusercontent.com/8669485/29741858-dd90f20c-8a42-11e7-86c4-7f146a1f5c93.png)
-
 ### fixed in commit 3d9f869115778aa55713c52d86d212fee84e489a
 
 - Tasks>Create Dataset>start to build a dataset...select some items>in left selection bar, select View Selected Items.
@@ -126,11 +125,11 @@ Group attributes should be removed
 Interviewer fields should be removed
 Event Location should be removed
 ![image](https://user-images.githubusercontent.com/8669485/29741475-9516b7e8-8a3b-11e7-8962-bf801dc02048.png)
-
 ### fixed in commit e367209344a1d44f8a29b528cf1fc5b72a324a78
 
 - Tasks>Create Dataset...get to the end - alignment of selections and radio buttons is messy:
 ![image](https://user-images.githubusercontent.com/8669485/29742254-8a91e92e-8a49-11e7-90a8-0f71006e9087.png)
+### fixed in commit 5bcdd763d54db22847995caebfddce7e46e88975
 
 - Tasks>Create Dataset...workflow should be removed (from all screens)
 Also...there are scroll bars on many screens that are not needed  and should be removed.
