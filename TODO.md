@@ -99,8 +99,10 @@ Tasks>CRFs>Batch CRF version migration
 When I cancel out of the Edit screen, it returns me to Administer Subjects. Should return to View Subject Record screen (where I was prior to clicking Global Subject Record/Edit)
 - This has been an issue for a long time, but thought I'd mention it...Subject Matrix > View a subject > CRFs are listed in order 1,2,3,4. Enter data into CRF 1. It returns you to the View subject record, but now the CRFs are listed in order 2,3,4,1. This has been a point of confusion for site users in 3.x for some time- if we can take it out, let's!
 - Tasks >Schedule Event - Flags should be empty query bubbles. Also, for start date/time, the asterisk should be next to the start date field (time is not required, but start date is.)
-![image](https://user-images.githubusercontent.com/8669485/29741639-1ee6c316-8a3f-11e7-8769-3dcd05cc9ad6.png)
+  #### fixed in commit ff53949ed5fabcb89b9eb3782e4068c4722581db
 
+![image](https://user-images.githubusercontent.com/8669485/29741639-1ee6c316-8a3f-11e7-8769-3dcd05cc9ad6.png)
+   #### fixed in 
 ### - Queries and Queries Window:
 - Event-level Query window now lists the user(s) in assign to drop-down, but shows "first last" instead of user's first name and last name:
 ![image](https://user-images.githubusercontent.com/8669485/29750333-e11e9c3e-8b0b-11e7-83b9-5471a677ff61.png)
