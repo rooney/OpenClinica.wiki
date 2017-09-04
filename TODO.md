@@ -140,7 +140,7 @@ a3c-11e7-9b77-38d5584d41e9.png)
 
 -Tasks>Create Dataset - create a dataset, click Go back to dataset - old delete icon should be replaced with new one:
 ![image](https://user-images.githubusercontent.com/8669485/29741905-accbdee2-8a43-11e7-950d-b980876d3ed9.png)
-  #### fixed in commit 3f14ea8eab86f94749f6eafc2c4a025df40f8e80
+   #### fixed in commit 3f14ea8eab86f94749f6eafc2c4a025df40f8e80
 
 ## Tasks>Sites
 
