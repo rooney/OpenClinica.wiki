@@ -10,6 +10,7 @@
 - [Cosmetic ] When closing a query, change the instructions text above the Detailed Note text box to "Respond below to close this Query:". (visible when you click the close button for subject/event query).
 - [Cosmetic ] Queries: Remove all column headers in summary table.
 - [Cosmetic] Update Query status icon bubbles to unique colors per status (New=red, Updated=yellow, Closed=black, Closed-Modified=Gray). This should match the colors that will be updated in Enketo.
+   #### fixed in commit 3de1dc1a0a1184f42c33208f00d026ddbbf62710
 - [Cosmetic ] Put this CSS in https://github.com/openclinica/openclinica-ux/tree/oc2017-bridge-8-1-17
 - [ ] oc logo is still broken on the link referenced (demo), but looks fine on dev. (I'm assuming the updates weren't pushed to demo.)
 - ~~Remove the User Audit log link from the Tasks> Monitor & Manage data~~
