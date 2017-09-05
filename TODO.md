@@ -46,6 +46,7 @@
 Subject Matrix > View Subject:
 - Remove Locations column, make Actions header Event Actions, remove the random ; in CRF section:
 ![image](https://user-images.githubusercontent.com/8669485/29692178-bd780bdc-88fc-11e7-8492-da8a69b08085.png)
+  #### fixed in commit 77fbc126dced8f3aafc86f12d7e703c08e9ec9af
 - The hover text for Data Entry Started still says Initial Data Entry:
 ![image](https://user-images.githubusercontent.com/8669485/29752075-2672bd42-8b25-11e7-8afd-aa3a00c528e9.png) (in View by Event also)
 - It looks like the random ; is there when no DE has been done yet. It should just be blank, but the column should be a standard width so the set of icons line up no matter what is in that column:
