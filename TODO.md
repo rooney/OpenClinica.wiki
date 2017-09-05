@@ -109,6 +109,7 @@ When I cancel out of the Edit screen, it returns me to Administer Subjects. Shou
 ### - Queries and Queries Window:
 - Event-level Query window now lists the user(s) in assign to drop-down, but shows "first last" instead of user's first name and last name:
 ![image](https://user-images.githubusercontent.com/8669485/29750333-e11e9c3e-8b0b-11e7-83b9-5471a677ff61.png)
+       #### fixed in commit ef5117dd23f5cb4301d54872393a04db7ffc178d
 Queries Window - Summary table too wide.
 Icons are incorrect (e.g., "new" with an empty bubble (meaning not yet created)
 ![image](https://user-images.githubusercontent.com/8669485/29741391-bcf22d30-8a39-11e7-8aff-7e73627fbf10.png)
