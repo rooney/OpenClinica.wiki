@@ -62,6 +62,7 @@ but if I view by event, CRFs are listed in reverse order:
 ![image](https://user-images.githubusercontent.com/8669485/29715131-0a22a33a-8974-11e7-9ce4-775ce1c92572.png)
 - Sidebar doesn't populate PI or IRB approval date - did we get rid of those in sbs? If so, they should be removed here. If not, why aren't they populating?
 ![image](https://user-images.githubusercontent.com/8669485/29742074-6cdb7902-8a46-11e7-82c9-c5a3625b8720.png)
+#### fixed in commit 21d8ae680dd076d8bae81ddafacfd5ee40be306f
 - Subject Matrix > Add New Subject - border is layered:
 ![image](https://user-images.githubusercontent.com/8669485/29742093-cc88d836-8a46-11e7-9832-ec7b9a0fbe46.png)
 - Subject Matrix > Add New Subject AND Tasks> Add Subject should display same screen, which should appear as follows (only better aligned):
