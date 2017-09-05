@@ -71,6 +71,7 @@ similarly...
 ![image](https://user-images.githubusercontent.com/8669485/29751763-01739b74-8b20-11e7-868a-8e4804347eea.png)
 - Subject Matrix>View a subject>Subject Record link>Edit - flag should be query bubble:
 ![image](https://user-images.githubusercontent.com/8669485/29742110-2ff76b80-8a47-11e7-9415-6dc5b2e6dd30.png)
+   #### fixed in commit d3fe0f75db993a99a2f30f610cc383560e78f920
 - Subject Matrix>click a scheduled event>view/enter data. Side bar should not have location, and form icons should be aligned:
 ![image](https://user-images.githubusercontent.com/8669485/29742124-6a711e00-8a47-11e7-9b87-371f0de1d71f.png)
 - Subject Matrix >  Schedule Event (also in View by Event > Schedule Event)
