@@ -113,6 +113,7 @@ When I cancel out of the Edit screen, it returns me to Administer Subjects. Shou
 ### - Queries Window - Summary table too wide.
 Icons are incorrect (e.g., "new" with an empty bubble (meaning not yet created)
 ![image](https://user-images.githubusercontent.com/8669485/29741391-bcf22d30-8a39-11e7-8aff-7e73627fbf10.png)
+#### fixed in commit ef5117dd23f5cb4301d54872393a04db7ffc178d
 - [Cosmetic (but should be fixed! ] When I click Show More in Queries, one column header is: "Discrepancy Note Bean .created Date"
 ![image](https://user-images.githubusercontent.com/8669485/29742306-cbb4e978-8a4a-11e7-9e52-1a205f6759fb.png)
 -Closed Modified has wrong font in queries detailed table.
