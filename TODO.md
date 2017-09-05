@@ -56,6 +56,7 @@ Subject Matrix > View Subject:
 - Subject Matrix - view a subject, then click Schedule New Event and Cancel - throws you back to the Subject Matrix; should put you back on the View Subject screen.
 - Subject Matrix - view subject, edit event: Event-query icons look like they have a status of "closed" even when there's no query 
 ![image](https://user-images.githubusercontent.com/8669485/29742277-0b5a54f6-8a4a-11e7-91f4-a50ad2888b5f.png)
+ #### fixed in commit 756a6d1c0822479a65091ee96ff606985fc936a6
 - Subject Matrix > view a subject: CRFs are listed in the order they were added to the event in sbs, 
 ![image](https://user-images.githubusercontent.com/8669485/29715184-307d6d9e-8974-11e7-829e-e8c792c9be13.png)
 but if I view by event, CRFs are listed in reverse order:
