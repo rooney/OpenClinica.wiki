@@ -42,7 +42,7 @@
   #### fixed in commit d485d4948f3e46221c9b24b7c56d4fae13f7e0be
  - Balance 'Task' menu so items aren't overly stacked on either left or right
 ![image](https://user-images.githubusercontent.com/8669485/29742605-70a59f40-8a50-11e7-81a7-c746bb4cc191.png)
-
+  #### fixed in commit 69acc34fcaedafc87366b712f966bd1ba93a964b
 ### Subject Matrix:
 Subject Matrix > View Subject:
 - Remove Locations column, make Actions header Event Actions, remove the random ; in CRF section:
