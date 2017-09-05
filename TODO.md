@@ -76,6 +76,7 @@ similarly...
    #### fixed in commit d3fe0f75db993a99a2f30f610cc383560e78f920
 - Subject Matrix>click a scheduled event>view/enter data. Side bar should not have location, and form icons should be aligned:
 ![image](https://user-images.githubusercontent.com/8669485/29742124-6a711e00-8a47-11e7-9b87-371f0de1d71f.png)
+  #### fixed in commit 087528a4c7f799f80cd6c68379457a52067ef2a6
 - Subject Matrix >  Schedule Event (also in View by Event > Schedule Event)
 0 is auto-populated in minutes field after clicking "Proceed to enter data"- should be blank so user can easily move on to DE. Even if a valid time (e.g. 11:11 is entered, the minutes are reset to 0 and the same message displays. Can't get to the DE screen): Also - flags are displayed rather than bubbles.
 ![image](https://user-images.githubusercontent.com/8669485/29714671-262a7fe6-8972-11e7-995d-eed9ff7887ae.png)
