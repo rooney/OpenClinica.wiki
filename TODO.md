@@ -39,6 +39,7 @@
 ![image](https://user-images.githubusercontent.com/8669485/29742240-509df8de-8a49-11e7-8c40-b446a1af7539.png)
 - [Functional & Cosmetic] Tasks menu should be updated to remove unused options. It should only have these sections/options: ~~GROUPS should come off the menu.~~
 ![image](https://user-images.githubusercontent.com/8669485/29742206-c34e0ed8-8a48-11e7-9b92-64bddab4c285.png)
+  #### fixed in commit d485d4948f3e46221c9b24b7c56d4fae13f7e0be
  - Balance 'Task' menu so items aren't overly stacked on either left or right
 ![image](https://user-images.githubusercontent.com/8669485/29742605-70a59f40-8a50-11e7-81a7-c746bb4cc191.png)
 
