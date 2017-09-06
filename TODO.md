@@ -69,6 +69,7 @@ but if I view by event, CRFs are listed in reverse order:
 #### fixed in commit 21d8ae680dd076d8bae81ddafacfd5ee40be306f
 - Subject Matrix > Add New Subject - border is layered:
 ![image](https://user-images.githubusercontent.com/8669485/29742093-cc88d836-8a46-11e7-9832-ec7b9a0fbe46.png)
+  ##### fixed in commit 8e8ea633c3f391533053b41cee9baf58f96bc9b8
 - Subject Matrix > Add New Subject AND Tasks> Add Subject should display same screen, which should appear as follows (only better aligned):
 ![image](https://user-images.githubusercontent.com/8669485/29742097-01c49ed6-8a47-11e7-8678-7fd4f590d9c3.png)
   ##### fixed in commit e580732c3db8ca9ff9564f3125c53182287987f3
