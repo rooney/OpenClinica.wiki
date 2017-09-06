@@ -71,6 +71,7 @@ but if I view by event, CRFs are listed in reverse order:
 ![image](https://user-images.githubusercontent.com/8669485/29742093-cc88d836-8a46-11e7-9832-ec7b9a0fbe46.png)
 - Subject Matrix > Add New Subject AND Tasks> Add Subject should display same screen, which should appear as follows (only better aligned):
 ![image](https://user-images.githubusercontent.com/8669485/29742097-01c49ed6-8a47-11e7-8678-7fd4f590d9c3.png)
+  ##### fixed in commit e580732c3db8ca9ff9564f3125c53182287987f3
 - Subject Matrix - hover over each status icon. There should be a space between the : and the status - fixed on some statuses, not fixed on others:
 ![image](https://user-images.githubusercontent.com/8669485/29741968-b77239b2-8a44-11e7-8c47-8e59f6c8788f.png)
 similarly...
