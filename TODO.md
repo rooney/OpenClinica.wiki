@@ -33,6 +33,7 @@
 ![image](https://user-images.githubusercontent.com/8669485/29668242-718fb2f0-88ad-11e7-9a55-cd2e29aa3566.png)
 - Click on the study name top left corrner > View an Event > View a form in the event - Metadata icon is incorrect (it shows the edit icon)
 ![image](https://user-images.githubusercontent.com/8669485/29742198-9f98b038-8a48-11e7-811e-977765ca894a.png)
+##### fixed in commit 2d71569015127657baad0c1297f614e2273eab87
 - Button in the header indicating environment should have drop-down to toggle to a different environment for that study (Test or Production).
 - Mark-up level edit - see if there is a way to get our tables to look sharper. (Ben?)
 - Change Study/Site: Text looks squished. Also, If a study hasn’t been published to production insert the text “not yet published” where the red circle is. The text can be red too.
