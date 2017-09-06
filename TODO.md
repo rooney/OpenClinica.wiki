@@ -31,6 +31,7 @@
 ![image](https://user-images.githubusercontent.com/8669485/29752415-768e9660-8b2b-11e7-862f-e39fa89e26d6.png)
 - Need spacing like this on all pages of runtime.
 ![image](https://user-images.githubusercontent.com/8669485/29668242-718fb2f0-88ad-11e7-9a55-cd2e29aa3566.png)
+  ##### fixed in commit b1583cb1a48bac0ebfaf1c95ef5923c9c3901ee4
 - Click on the study name top left corrner > View an Event > View a form in the event - Metadata icon is incorrect (it shows the edit icon)
 ![image](https://user-images.githubusercontent.com/8669485/29742198-9f98b038-8a48-11e7-811e-977765ca894a.png)
 ##### fixed in commit 2d71569015127657baad0c1297f614e2273eab87
