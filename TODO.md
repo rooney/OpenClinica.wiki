@@ -56,6 +56,7 @@ Subject Matrix > View Subject:
 - Left banner text is messy: Different fonts and different indentation, and for some reason "scheduled" is a hyperlink (that doesn't go anywhere)
 ![image](https://user-images.githubusercontent.com/8669485/29742030-b0524f7c-8a45-11e7-9f27-497184a6b8ce.png)
 - Subject Matrix - view a subject, then click Schedule New Event and Cancel - throws you back to the Subject Matrix; should put you back on the View Subject screen.
+##### fixed in commit c78f92f8f2e17fecf5fded9c0b24b621f5f94dde
 - Subject Matrix - view subject, edit event: Event-query icons look like they have a status of "closed" even when there's no query 
 ![image](https://user-images.githubusercontent.com/8669485/29742277-0b5a54f6-8a4a-11e7-91f4-a50ad2888b5f.png)
  #### fixed in commit 756a6d1c0822479a65091ee96ff606985fc936a6
