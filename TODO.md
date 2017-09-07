@@ -2,18 +2,21 @@
 - [ ] When the tasks mega menu is open it is not closing in the right wait we can demo it to show you.
 - [ ] After creating a study subject clear all data in the inputs. 
 - [Cosmetic ] Implement new skin -> https://github.com/OpenClinica/openclinica-ux/tree/oc2017-bridge-8-23-17
+   ##### fixed in commit 3de1dc1a0a1184f42c33208f00d026ddbbf62710
 - [Cosmetic ] On Study/Event query UI, rename Update Note and Close Note to Update and Close Query (might have already if been updated)
 - [Cosmetic] Update the favicon to use the OC swoosh logo from openclinica.com. This should be carried over to the study manager/designer apps as well.
 - [Cosmetic ] Change all hover text for queries/query icons from 'Discrepancy Note' to 'Query'
+  ##### fixed in commit 3de1dc1a0a1184f42c33208f00d026ddbbf62710
 - [Cosmetic ] When updating a query, change the instructions text above the Detailed Note text box to "Respond below to update this Query:". (visible when you click the update button for subject/event query).
 - [Cosmetic] Update query icons on Edit Study Subject screen (was flags, not bubbles)
 - [Cosmetic ] When closing a query, change the instructions text above the Detailed Note text box to "Respond below to close this Query:". (visible when you click the close button for subject/event query).
 - [Cosmetic ] Queries: Remove all column headers in summary table.
   ##### fixed in commit 3de1dc1a0a1184f42c33208f00d026ddbbf62710
 - [Cosmetic] Update Query status icon bubbles to unique colors per status (New=red, Updated=yellow, Closed=black, Closed-Modified=Gray). This should match the colors that will be updated in Enketo.
-   ##### fixed in commit 3de1dc1a0a1184f42c33208f00d026ddbbf62710
+  ##### fixed in commit 3de1dc1a0a1184f42c33208f00d026ddbbf62710
 - [Cosmetic ] Put this CSS in https://github.com/openclinica/openclinica-ux/tree/oc2017-bridge-8-1-17
 - [ ] oc logo is still broken on the link referenced (demo), but looks fine on dev. (I'm assuming the updates weren't pushed to demo.)
+  ##### fixed in commit 3de1dc1a0a1184f42c33208f00d026ddbbf62710
 - ~~Remove the User Audit log link from the Tasks> Monitor & Manage data~~
 ~~- [Cosmetic]Maybe I’m a spazzy mouser, but I find that often (almost always) when I’m headed to the Tasks menu the user menu often pops down as I "drive by".~~
 - ~~View by event has "initial data entry" icon for event status - should be "Data Entry Started" icon, and icon key should be displayed in the left (like it is in view by subject):
