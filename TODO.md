@@ -89,6 +89,7 @@ but if I view by event, CRFs are listed in reverse order:
 similarly...
 - Subject Matrix > click on a non-repeating event icon and a repeating event icon - Status text is inconsistent; repeating event has the text bold and has an extra space before the colon; non-repeating event needs a space after the colon.
 ![image](https://user-images.githubusercontent.com/8669485/29751763-01739b74-8b20-11e7-868a-8e4804347eea.png)
+   ###### fixed in commit 28c7837214655a112d0046685a41b51b165fdc7e
 - Subject Matrix>View a subject>Subject Record link>Edit - flag should be query bubble:
 ![image](https://user-images.githubusercontent.com/8669485/29742110-2ff76b80-8a47-11e7-9415-6dc5b2e6dd30.png)
    #### fixed in commit d3fe0f75db993a99a2f30f610cc383560e78f920
