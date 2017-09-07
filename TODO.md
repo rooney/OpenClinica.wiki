@@ -13,6 +13,7 @@
   ##### fixed in commit 3de1dc1a0a1184f42c33208f00d026ddbbf62710
 - [Cosmetic ] When updating a query, change the instructions text above the Detailed Note text box to "Respond below to update this Query:". (visible when you click the update button for subject/event query).
 - [Cosmetic] Update query icons on Edit Study Subject screen (was flags, not bubbles)
+  ##### fixed in commit 3de1dc1a0a1184f42c33208f00d026ddbbf62710
 - [Cosmetic ] When closing a query, change the instructions text above the Detailed Note text box to "Respond below to close this Query:". (visible when you click the close button for subject/event query).
 - [Cosmetic ] Queries: Remove all column headers in summary table.
   ##### fixed in commit 3de1dc1a0a1184f42c33208f00d026ddbbf62710
