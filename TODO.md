@@ -1,10 +1,14 @@
 # Cosmetic changes
 - [ ] When the tasks mega menu is open it is not closing in the right wait we can demo it to show you.
+  ##### fixed in commit 3de1dc1a0a1184f42c33208f00d026ddbbf62710
 - [ ] After creating a study subject clear all data in the inputs. 
+  ##### fixed in commit 3de1dc1a0a1184f42c33208f00d026ddbbf62710
 - [Cosmetic ] Implement new skin -> https://github.com/OpenClinica/openclinica-ux/tree/oc2017-bridge-8-23-17
    ##### fixed in commit 3de1dc1a0a1184f42c33208f00d026ddbbf62710
 - [Cosmetic ] On Study/Event query UI, rename Update Note and Close Note to Update and Close Query (might have already if been updated)
+  ##### fixed in commit 3de1dc1a0a1184f42c33208f00d026ddbbf62710
 - [Cosmetic] Update the favicon to use the OC swoosh logo from openclinica.com. This should be carried over to the study manager/designer apps as well.
+   ##### fixed in commit 3de1dc1a0a1184f42c33208f00d026ddbbf62710
 - [Cosmetic ] Change all hover text for queries/query icons from 'Discrepancy Note' to 'Query'
   ##### fixed in commit 3de1dc1a0a1184f42c33208f00d026ddbbf62710
 - [Cosmetic ] When updating a query, change the instructions text above the Detailed Note text box to "Respond below to update this Query:". (visible when you click the update button for subject/event query).
