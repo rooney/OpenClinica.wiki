@@ -62,6 +62,7 @@ Subject Matrix > View Subject:
   #### fixed in commit 77fbc126dced8f3aafc86f12d7e703c08e9ec9af
 - The hover text for Data Entry Started still says Initial Data Entry:
 ![image](https://user-images.githubusercontent.com/8669485/29752075-2672bd42-8b25-11e7-8afd-aa3a00c528e9.png) (in View by Event also)
+   ##### fixed in commit 9303c56ae119fa777b985a0cb2424f259a10d957
 - It looks like the random ; is there when no DE has been done yet. It should just be blank, but the column should be a standard width so the set of icons line up no matter what is in that column:
 ![image](https://user-images.githubusercontent.com/8669485/29751856-636c1378-8b21-11e7-8b7b-e1b18acfbb4d.png)
 - Left banner text is messy: Different fonts and different indentation, and for some reason "scheduled" is a hyperlink (that doesn't go anywhere)
